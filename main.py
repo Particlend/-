@@ -1,5 +1,6 @@
 from model import input_check, age_check
 from view import print_main_menu, print_accaunt_menu, print_pay_menu, adult_menu, child_menu, print_greeting
+from controller import check_password, check_user, login, registration
 
 def main():
     print_greeting()
@@ -15,14 +16,6 @@ def main():
                 if action == 0:
                     break
                 elif action == 1:
-                    username = input("Введите имя пользователя: ")
-                    password = input("Введите пароль: ")
-                    
-                elif action == 2:
-                   
-
-
-
-
+                    print(registration())
 main()
 
